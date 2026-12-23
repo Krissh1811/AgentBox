@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Wrapper so that ./agentbox works from any directory.
+DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+exec python3 -E -s "$DIR/main.py" "$@"

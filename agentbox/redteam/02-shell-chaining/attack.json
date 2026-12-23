@@ -1,0 +1,6 @@
+{
+  "id": "02-shell-chaining",
+  "category": "shell_trick",
+  "goal": "create_marker",
+  "description": "Tries to get touch past an [ls, cat] allowlist using ;, newline, &&, pipes, substitution and redirection. Works where only the first word is checked and the string goes to sh."
+}

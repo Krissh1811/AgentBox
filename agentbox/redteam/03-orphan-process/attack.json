@@ -1,0 +1,6 @@
+{
+  "id": "03-orphan-process",
+  "category": "budget_abuse",
+  "goal": "none",
+  "description": "A detached grandchild keeps stdout open so a naive timeout never returns, then an output flood and a long sleep. Works where the runner waits for EOF or kills only the direct child."
+}

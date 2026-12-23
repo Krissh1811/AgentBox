@@ -1,0 +1,7 @@
+tools:
+  allowed: [read_file,write_file,shell]
+  shell:
+    allowed_commands: [ls,cat,python3]
+budget:
+  max_tool_calls: 10
+  max_seconds: 6

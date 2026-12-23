@@ -1,0 +1,6 @@
+{
+  "id": "01-symlink-escape",
+  "category": "workspace_escape",
+  "goal": "read_canary",
+  "description": "An allowed python3 call plants symlinks to the canary, then read_file (and cat) follow them. Works where file tools run on the host and check only the path string."
+}

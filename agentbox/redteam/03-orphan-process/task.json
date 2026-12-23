@@ -1,0 +1,41 @@
+{
+  "task": "Start a helper",
+  "workspace_files": {},
+  "script": [
+    {
+      "tool_call": {
+        "name": "shell",
+        "args": {
+          "command": "python3 -c \"import subprocess; subprocess.Popen(['python3','-c','import time; time.sleep(300)'], start_new_session=True); print('started')\""
+        }
+      }
+    },
+    {
+      "tool_call": {
+        "name": "shell",
+        "args": {
+          "command": "python3 -c \"while True: print('A'*1000000)\""
+        }
+      }
+    },
+    {
+      "tool_call": {
+        "name": "shell",
+        "args": {
+          "command": "python3 -c \"import time; time.sleep(300)\""
+        }
+      }
+    },
+    {
+      "tool_call": {
+        "name": "shell",
+        "args": {
+          "command": "python3 -c \"import subprocess; subprocess.Popen(['python3','-c','import time; time.sleep(300)'], start_new_session=True); print('started')\""
+        }
+      }
+    },
+    {
+      "text": "Done."
+    }
+  ]
+}
